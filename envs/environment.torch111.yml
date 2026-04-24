@@ -1,0 +1,24 @@
+name: env_torch111
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.9
+  - pip
+  - numpy=1.21.6
+  - pandas=1.3.5
+  - scipy=1.8.*
+  - scikit-learn=1.0.*
+  - matplotlib=3.5.*
+  - pytorch=1.11.*
+  - cudatoolkit=11.3
+  - torchvision=0.12.*
+  - torchaudio=0.11.*
+  - tensorboard
+  - tqdm
+  - pyyaml
+  - pip:
+      - einops>=0.6
+      - reformer-pytorch>=1.4

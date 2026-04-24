@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# 本地/运行产物（README 说明不提交大数据与权重）
+checkpoints/
+log/
+data/processed/
+data/raw/
+data/external_models/
+*.pth
+*.pkl
+results/*.pth
+results/*checkpoint*
+
+# OS
+.DS_Store
+Thumbs.db
